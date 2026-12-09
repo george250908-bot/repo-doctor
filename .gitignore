@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Raw API response cache -- regenerated locally per machine/run, not meant for version control.
+# See README.md "速率限制与 Token" for why this exists and how it is rebuilt.
+data/cache/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/
